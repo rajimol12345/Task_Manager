@@ -1,0 +1,184 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Design Homepage",
+      "description": "Create wireframes and mockups for the homepage.",
+      "status": "todo"
+    },
+    {
+      "id": 2,
+      "title": "Set up Database",
+      "description": "Configure MongoDB and create collections.",
+      "status": "inprogress"
+    },
+    {
+      "id": 3,
+      "title": "Implement Authentication",
+      "description": "Add JWT login and registration flow.",
+      "status": "inprogress"
+    },
+    {
+      "id": 4,
+      "title": "Deploy App",
+      "description": "Deploy the React app to Vercel.",
+      "status": "completed"
+    },
+    {
+      "id": 5,
+      "title": "Write Unit Tests",
+      "description": "Add Jest tests for the dashboard and API calls.",
+      "status": "todo"
+    },
+    {
+      "id": 6,
+      "title": "Create Task API",
+      "description": "Build REST API endpoints for tasks management.",
+      "status": "completed"
+    },
+    {
+      "id": 7,
+      "title": "Update CSS Styles",
+      "description": "Improve responsive layout and colors.",
+      "status": "todo"
+    },
+    {
+      "id": 8,
+      "title": "Integrate Charts",
+      "description": "Display task statistics using Recharts.",
+      "status": "inprogress"
+    },
+    {
+      "id": 9,
+      "title": "Optimize Images",
+      "description": "Compress and lazy-load all images for better performance.",
+      "status": "todo"
+    },
+    {
+      "id": 10,
+      "title": "Create User Profile Page",
+      "description": "Display user info and allow profile editing.",
+      "status": "inprogress"
+    },
+    {
+      "id": 11,
+      "title": "Implement Dark Mode",
+      "description": "Add theme toggle and save preference.",
+      "status": "completed"
+    },
+    {
+      "id": 12,
+      "title": "Fix Navbar Bug",
+      "description": "Navbar overlaps content on smaller devices.",
+      "status": "todo"
+    },
+    {
+      "id": 13,
+      "title": "Add Notifications",
+      "description": "Show task updates and alerts using toast notifications.",
+      "status": "inprogress"
+    },
+    {
+      "id": 14,
+      "title": "Improve SEO",
+      "description": "Add meta tags and improve Lighthouse SEO score.",
+      "status": "completed"
+    },
+    {
+      "id": 15,
+      "title": "Create Admin Panel",
+      "description": "Add CRUD interface for managing users.",
+      "status": "inprogress"
+    },
+    {
+      "id": 16,
+      "title": "Setup Logger",
+      "description": "Add Winston logger for API errors.",
+      "status": "todo"
+    },
+    {
+      "id": 17,
+      "title": "Enhance Dashboard UI",
+      "description": "Add cards, animations, and better layout.",
+      "status": "inprogress"
+    },
+    {
+      "id": 18,
+      "title": "Payment Gateway Integration",
+      "description": "Add Razorpay checkout integration.",
+      "status": "todo"
+    },
+    {
+      "id": 19,
+      "title": "Create Email Templates",
+      "description": "Design HTML templates for user onboarding.",
+      "status": "completed"
+    },
+    {
+      "id": 20,
+      "title": "Backup Database",
+      "description": "Schedule automatic DB backups every 24 hours.",
+      "status": "todo"
+    },
+    {
+      "id": 21,
+      "title": "Setup CI/CD Pipeline",
+      "description": "Automate deployment using GitHub Actions.",
+      "status": "inprogress"
+    },
+    {
+      "id": 22,
+      "title": "Fix Login Bug",
+      "description": "Resolve issue where users can't login after password reset.",
+      "status": "todo"
+    },
+    {
+      "id": 23,
+      "title": "Add User Roles",
+      "description": "Implement role-based access control for admin and users.",
+      "status": "inprogress"
+    },
+    {
+      "id": 24,
+      "title": "Refactor Codebase",
+      "description": "Clean up components and improve code readability.",
+      "status": "completed"
+    },
+    {
+      "id": 25,
+      "title": "Setup Analytics",
+      "description": "Integrate Google Analytics and track user behavior.",
+      "status": "todo"
+    },
+    {
+      "id": 26,
+      "title": "Add FAQ Page",
+      "description": "Provide common questions and answers for users.",
+      "status": "completed"
+    },
+    {
+      "id": 27,
+      "title": "Implement Search",
+      "description": "Add search functionality for tasks and users.",
+      "status": "inprogress"
+    },
+    {
+      "id": 28,
+      "title": "Fix Mobile Layout",
+      "description": "Ensure app looks good on all screen sizes.",
+      "status": "todo"
+    },
+    {
+      "id": 29,
+      "title": "Integrate Chat Feature",
+      "description": "Allow users to chat in real-time using Socket.io.",
+      "status": "inprogress"
+    },
+    {
+      "id": 30,
+      "title": "Add Export CSV",
+      "description": "Enable users to export task data as CSV file.",
+      "status": "completed"
+    }
+  ]
+}

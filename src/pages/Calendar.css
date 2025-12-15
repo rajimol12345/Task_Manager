@@ -1,0 +1,175 @@
+/* ===========================
+   MAIN WRAPPER
+=========================== */
+.calendar-wrapper {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Inter", sans-serif;
+  position: relative;
+}
+
+/* ===========================
+   HEADER & BUTTON
+=========================== */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.add-event-btn {
+  background: #4f46e5;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s ease-in-out;
+}
+
+.add-event-btn:hover {
+  background: #4338ca;
+}
+
+/* ===========================
+   EVENT FORM
+=========================== */
+.event-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.event-form input[type="text"],
+.event-form input[type="date"] {
+  padding: 8px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 160px;
+}
+
+.event-form button {
+  background: #16a34a;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.event-form button:hover {
+  background: #15803d;
+}
+
+/* ===========================
+   FULLCALENDAR STYLES
+=========================== */
+.fc {
+  margin-top: 20px;
+}
+
+.fc-toolbar-title {
+  font-size: 1.4rem !important;
+  font-weight: 600;
+}
+
+.fc-button {
+  background: #4f46e5 !important;
+  border: none !important;
+  padding: 6px 10px !important;
+  border-radius: 6px !important;
+  font-size: 14px !important;
+  color: white !important;
+}
+
+.fc-button:hover {
+  background: #4338ca !important;
+}
+
+.fc-day-today {
+  background-color: #eef2ff !important;
+}
+
+/* Calendar events */
+.fc-event {
+  background: #4f46e5 !important;
+  border: none !important;
+  padding: 4px !important;
+  border-radius: 4px;
+  font-size: 13px !important;
+  color: white !important;
+}
+
+.fc-event:hover {
+  background: #4338ca !important;
+}
+
+/* ===========================
+   POPUP ACTION MENU (EDIT/DELETE)
+=========================== */
+.event-action-menu {
+  position: absolute;
+  background: white;
+  border: 1px solid #dcdcdc;
+  padding: 12px;
+  border-radius: 8px;
+  width: 140px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 9999;
+}
+
+.event-action-menu button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.event-action-menu button:hover {
+  background: #4338ca;
+}
+
+.event-action-menu button:last-child {
+  background: #9ca3af;
+}
+
+.event-action-menu button:last-child:hover {
+  background: #6b7280;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+  .calendar-wrapper {
+    padding: 15px;
+  }
+
+  .event-form {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .event-form input {
+    width: 100%;
+  }
+
+  .calendar-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
